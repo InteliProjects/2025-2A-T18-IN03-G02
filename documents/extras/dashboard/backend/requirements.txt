@@ -1,0 +1,17 @@
+# Dependências de Análise de Dados e Machine Learning (Para Notebooks)
+pandas==2.0.3
+numpy==1.26.4
+scikit-learn==1.3.0
+matplotlib
+ipython
+joblib
+
+# Dependências da API e Servidor (Para o Dashboard/Backend)
+fastapi
+uvicorn[standard]
+pydantic
+
+
+
+
+

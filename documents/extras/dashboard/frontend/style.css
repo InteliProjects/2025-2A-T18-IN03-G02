@@ -1,0 +1,193 @@
+:root {
+    --bg-light: #F7F8FC; /* Fundo principal cinza claro */
+    --panel-bg: #FFFFFF; /* Fundo dos painéis/cards brancos */
+    --primary-dark: #2C2E54; /* Azul escuro principal para textos e elementos de destaque */
+    --primary-accent: #6C50F0; /* Roxo/Azul vibrante para botões e detalhes */
+    --text-dark: #2C2E54; /* Cor principal de texto */
+    --text-medium: #8A92A6; /* Cinza médio para textos secundários */
+    --text-light: #FFFFFF; /* Texto sobre fundos escuros */
+    --border-color: #E9ECEF; /* Cor suave para bordas */
+
+    /* Cores para o medidor de risco */
+    --green: #28A745;
+    --yellow: #FFC107;
+    --red: #DC3545;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    background-color: var(--bg-light);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+header .logo svg {
+    fill: var(--primary-dark);
+}
+
+header h1 {
+    color: var(--primary-dark);
+}
+
+header h2 {
+    color: var(--text-medium);
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.dashboard-main {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 1.5rem;
+}
+
+.panel {
+    background-color: var(--panel-bg);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Painel do Simulador (Esquerda) */
+.simulator-panel h3 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--text-dark);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-medium);
+    margin-bottom: 0.25rem;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #F8F9FA;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-dark);
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+form button {
+    width: 100%;
+    padding: 0.85rem;
+    background-color: var(--primary-accent);
+    border: none;
+    border-radius: 6px;
+    color: var(--text-light);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.2s;
+}
+
+form button:hover {
+    opacity: 0.9;
+}
+
+/* Painel do Resultado (Centro) */
+.result-panel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gauge-container {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gauge-text {
+    position: absolute;
+    text-align: center;
+}
+
+.gauge-text span {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--primary-dark);
+}
+
+.gauge-text p {
+    font-size: 0.8rem;
+    color: var(--text-medium);
+    text-transform: uppercase;
+}
+
+/* Painel de Suporte (Direita) */
+.support-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.support-block h4 {
+    color: var(--primary-dark);
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.support-block p {
+    font-size: 0.9rem;
+    color: var(--text-medium);
+}
+.support-block p strong {
+    color: var(--text-dark);
+}
+
+#recommendations-list {
+    list-style-position: inside;
+    padding-left: 0.5rem;
+}
+#recommendations-list li {
+    font-size: 0.9rem;
+    color: var(--text-medium);
+    margin-bottom: 0.5rem;
+}
